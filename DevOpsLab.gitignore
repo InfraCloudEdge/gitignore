@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Terraform artifacts
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Virtual machine disk images
+*.qcow2
+*.vmdk
